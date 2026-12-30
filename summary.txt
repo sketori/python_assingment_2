@@ -1,0 +1,5 @@
+Sports Match Appearances Summary
+Number of records: 9
+Total points scored: 47.0 points
+Smallest score: 0.0 points
+Largest score: 18.0 points

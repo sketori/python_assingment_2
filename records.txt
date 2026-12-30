@@ -1,0 +1,11 @@
+Alexander Ovechkin; league; won; 3; LGE-101
+Nick Kyrgios; friendly; lost; 12; FRD-102
+Justin Bailey; league; won; 2; LGE-103
+Alexander Ovechkin; league; lost; 1; LGE-104
+Garrett Pilon; friendly; won; 4; FRD-105
+Nick Kyrgios; league; won; 18; LGE-106
+Mason Morelli; league; lost; 0; LGE-107
+Justin Bailey; friendly; lost; 2; FRD-108
+Chase Priskie; league; won; 5; LGE-109
+Connor McDavid; league; won; 4; LGE-110
+Chase Priskie; league; won; 5.0; LGE-114

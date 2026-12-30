@@ -1,0 +1,3 @@
+League matches are part of the official season schedule.
+Friendly matches are used for practice and testing lineups.
+All scores are tracked in points for every match appearance.
